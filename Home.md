@@ -1,0 +1,59 @@
+Welcome to the 2nd RDF summit Wiki!
+
+## Summary
+
+* Dates: Feb 19-23, 2016
+* Place: Tohoku University, Miyagi, Japan
+* Host: Database Center for Life Science ([DBCLS](http://dbcls.rois.ac.jp)) and Tohoku Medical Megabank ([ToMMo](http://www.megabank.tohoku.ac.jp))
+* Accommodation: [Hotel Monte Hermana Sendai](http://www.monte-hermana.jp/sendai/)
+
+## Objectives
+
+In collaboration with the Tohoku Medical Megabank, we are exploring possibilities to utilize the reference genome graph technology to handle Japanese genomes. We worked on the development and standardization of the
+Semantic Web technologies in genome/sequence annotations in DDBJ/ENA/GenBank and Ensembl during [the 1st RDF summit](https://github.com/dbcls/rdfsummit). Therefore, it would be ideal to integrate those two graphs (sequence variations and semantic knowledge) for the future applications in life sciences.
+
+Tentative topics for the 2nd RDF summit may include (but not limited to):
+
+* Try to deploy the reference genome graph method to our Japanese genome data
+* Discuss and develop up/down-stream tools for utilizing the genome graph in production
+* Standardize a best way to semantically represent and use the reference genome graph
+* and any relevant issues raised by the participants
+
+### Program
+
+* Feb 18: arrival to Japan
+* Feb 19: gather at the hotel lobby by 9:00 AM, seminar at ToMMo 10:00-12:00, hackathon 13:00-18:00
+* Feb 20: hackathon 10:00-18:00
+* Feb 21: hackathon 10:00-18:00
+* Feb 22: hackathon 10:00-18:00
+* Feb 23: hackathon 10:00-12:00, wrap-up 13:00-18:00, party?
+* Feb 24: departure from Japan
+
+### Venue
+
+* Tohoku Medical Megabank ([ToMMo](http://www.megabank.tohoku.ac.jp))
+* [Hotel Monte Hermana Sendai](http://www.monte-hermana.jp/sendai/) (see detailed [directions](http://2014.biohackathon.org/venue))
+
+### Participants
+
+International:
+
+* Erik Garrison (Sanger, UK)
+* Maciek Otto (UCSC, US)
+* Orion Buske (Univ of Toronto, Canada)
+* Jerven Bolleman (SIB, Swiss)
+
+Domestic:
+
+* Soichi Ogishima (ToMMo, Japan)
+* Tazro Ohta (DBCLS, Japan)
+* Shin Kawano (DBCLS, Japan)
+* Atsuko Yamaguchi (DBCLS, Japan)
+* Shuichi Kawashima (DBCLS, Japan)
+* Toshiaki Katayama (DBCLS, Japan)
+
+### Organizers
+
+* Soichi Ogishima (ToMMo, Japan)
+* Toshiaki Katayama (DBCLS, Japan)
+
