@@ -9,7 +9,7 @@ Welcome to the 2nd RDF summit Wiki!
 
 ## Objectives
 
-In collaboration with the Tohoku Medical Megabank, Database Center for Life Science is exploring possibilities to utilize the reference genome graph technology to handle Japanese genomes. We worked on the development and standardization of the
+In collaboration with [the Tohoku Medical Megabank](http://www.megabank.tohoku.ac.jp), [the Database Center for Life Science](http://dbcls.rois.ac.jp) is exploring possibilities to utilize the reference genome graph technology to handle Japanese genomes. We worked on the development and standardization of the
 Semantic Web technologies in genome/sequence annotations in DDBJ/ENA/GenBank and Ensembl during [the 1st RDF summit](https://github.com/dbcls/rdfsummit). Therefore, it would be ideal to integrate those two graphs (sequence variations and semantic knowledge) for the future applications in life sciences.
 
 Tentative topics for the 2nd RDF summit may include (but not limited to):
@@ -56,4 +56,3 @@ Domestic:
 
 * Soichi Ogishima (ToMMo, Japan)
 * Toshiaki Katayama (DBCLS, Japan)
-
