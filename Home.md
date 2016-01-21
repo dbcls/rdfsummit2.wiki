@@ -38,17 +38,17 @@ Tentative topics for the 2nd RDF summit may include (but not limited to):
 
 International:
 
-* Erik Garrison (Sanger, UK)
-* Maciek Otto (UCSC, US)
-* Orion Buske (Univ of Toronto, Canada)
-* Jerven Bolleman (SIB, Swiss)
+* Erik Garrison (Sanger, UK) - vg
+* Jouni Siren (Sanger, UK) - GCSA2
+* Maciek Otto (UCSC, US) - reference genome graph server
+* Orion Buske (Univ of Toronto, Canada) - Match Maker Exchange, PhenomeCentral
+* Jerven Bolleman (SIB, Swiss) - UniProt RDF, FALDO
 * TBD ...
 
 Domestic:
 
 * TBD ...
 * Soichi Ogishima (ToMMo, Japan)
-* Tazro Ohta (DBCLS, Japan)
 * Shin Kawano (DBCLS, Japan)
 * Atsuko Yamaguchi (DBCLS, Japan)
 * Shuichi Kawashima (DBCLS, Japan)
