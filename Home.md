@@ -43,6 +43,7 @@ International:
 * Maciek Otto (UCSC, US) - reference genome graph server
 * Orion Buske (Univ of Toronto, Canada) - Match Maker Exchange, PhenomeCentral
 * Jerven Bolleman (SIB, Swiss) - UniProt RDF, FALDO
+* Kieron Taylor (EBI, UK) - Ensembl
 * TBD ...
 
 Domestic:
