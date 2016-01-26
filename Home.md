@@ -2,7 +2,7 @@ Welcome to the 2nd RDF summit Wiki!
 
 ## Summary
 
-* Dates: Feb 19-23, 2016
+* Dates: Feb 19-24, 2016
 * Place: Tohoku University, Miyagi, Japan
 * Host: Database Center for Life Science ([DBCLS](http://dbcls.rois.ac.jp)) and Tohoku Medical Megabank ([ToMMo](http://www.megabank.tohoku.ac.jp))
 * Accommodation: [Hotel Monte Hermana Sendai](http://www.monte-hermana.jp/sendai/)
