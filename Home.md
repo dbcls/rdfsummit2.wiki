@@ -27,7 +27,7 @@ Tentative topics for the 2nd RDF summit may include (but not limited to):
 * Feb 21: hackathon 10:00-18:00
 * Feb 22: hackathon 10:00-18:00
 * Feb 23: hackathon 10:00-12:00, wrap-up 13:00-18:00, party?
-* Feb 24: departure from Japan
+* Feb 24: meeting 9:00-12:00, departure from Japan
 
 ### Venue
 
@@ -40,6 +40,7 @@ International:
 
 * Erik Garrison (Sanger, UK) - vg
 * Jouni Siren (Sanger, UK) - GCSA2
+* Adam Novak (UCSC, US) - reference genome graph
 * Maciek Otto (UCSC, US) - reference genome graph server
 * Orion Buske (Univ of Toronto, Canada) - Match Maker Exchange, PhenomeCentral
 * Jerven Bolleman (SIB, Swiss) - UniProt RDF, FALDO
