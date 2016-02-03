@@ -14,10 +14,10 @@ Semantic Web technologies in genome/sequence annotations in DDBJ/ENA/GenBank and
 
 Tentative topics for the 2nd RDF summit may include (but not limited to):
 
-* Try to deploy the reference genome graph method to our Japanese genome data
+* Try to deploy the reference genome graph method to Japanese genome data
 * Discuss and develop up/down-stream tools for utilizing the genome graph in production
-* Standardize a best way to semantically represent and use the reference genome graph
-* and any relevant issues raised by the participants
+* Standardize the best way to semantically represent and use reference genome graph with annotations
+* and any relevant issues raised by participants
 
 ### Program
 
