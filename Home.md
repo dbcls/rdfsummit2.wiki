@@ -3,9 +3,9 @@ Welcome to the 2nd RDF summit Wiki!
 ## Summary
 
 * Dates: Feb 19-24, 2016
-* Place: Tohoku Medical Megabank Organization ([ToMMo](http://www.megabank.tohoku.ac.jp)), Tohoku University, Miyagi, Japan
+* Venue: Tohoku Medical Megabank Organization ([ToMMo](http://www.megabank.tohoku.ac.jp)), Tohoku University, Miyagi, Japan
+* Accommodation: [Hotel Monte Hermana Sendai](http://www.monte-hermana.jp/sendai/) (see detailed [directions](http://2014.biohackathon.org/venue))
 * Host: Database Center for Life Science ([DBCLS](http://dbcls.rois.ac.jp))
-* Accommodation: [Hotel Monte Hermana Sendai](http://www.monte-hermana.jp/sendai/)
 
 ## Objectives
 
@@ -38,11 +38,6 @@ Tentative topics for the 2nd RDF summit may include (but not limited to):
  * 18:00- party?
 * Feb 24: departure from Japan
   * 9:00-12:00 meeting (not mandatory)
-
-### Venue
-
-* Tohoku Medical Megabank Organization ([ToMMo](http://www.megabank.tohoku.ac.jp)), Tohoku University
-* [Hotel Monte Hermana Sendai](http://www.monte-hermana.jp/sendai/) (see detailed [directions](http://2014.biohackathon.org/venue))
 
 ### Participants
 
