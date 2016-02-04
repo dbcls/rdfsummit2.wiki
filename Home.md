@@ -56,6 +56,7 @@ Domestic:
 
 * TBD ...
 * Soichi Ogishima (ToMMo, Japan)
+* Hajime Suzuki (Tokyo Univ, Japan)
 * Kana Shimizu (AIST, Japan)
 * Shin Kawano (DBCLS, Japan)
 * Atsuko Yamaguchi (DBCLS, Japan)
