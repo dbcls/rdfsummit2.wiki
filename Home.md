@@ -6,6 +6,7 @@ Welcome to the 2nd RDF summit Wiki!
 * Venue: Tohoku Medical Megabank Organization ([ToMMo](http://www.megabank.tohoku.ac.jp)), Tohoku University, Miyagi, Japan
 * Accommodation: [Hotel Monte Hermana Sendai](http://www.monte-hermana.jp/sendai/) (see detailed [directions](http://2014.biohackathon.org/venue))
 * Host: Database Center for Life Science ([DBCLS](http://dbcls.rois.ac.jp))
+* Co-host: Tohoku Medical Megabank Organization ([ToMMo](http://www.megabank.tohoku.ac.jp))
 
 ## Objectives
 
