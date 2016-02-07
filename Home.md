@@ -51,11 +51,9 @@ International:
 * Orion Buske (Univ of Toronto, Canada) - Match Maker Exchange, PhenomeCentral
 * Jerven Bolleman (SIB, Swiss) - UniProt RDF, FALDO
 * Kieron Taylor (EBI, UK) - Ensembl
-* TBD ...
 
 Domestic:
 
-* TBD ...
 * Soichi Ogishima (ToMMo, Japan)
 * Hajime Suzuki (Univ of Tokyo, Japan)
 * Kana Shimizu (AIST, Japan)
