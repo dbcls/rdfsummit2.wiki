@@ -20,25 +20,25 @@ Tentative topics for the 2nd RDF summit may include (but not limited to):
 * Standardize the best way to semantically represent and use reference genome graph with annotations
 * and any relevant issues raised by participants
 
-### Program
+### Schedule
 
-* Feb 18: arrival to Japan
+* Feb 18: Arrival to Japan
 * Feb 19:
-  * gather at the hotel lobby by 9:00 AM
-  * 10:00-12:00 seminar at ToMMo --> See the program in [[Seminar]]
-  * 13:00-18:00 hackathon
+  * 9:00 Gather at the hotel lobby
+  * 10:00-12:00 [[Seminar]] at ToMMo
+  * 13:00-18:00 Hackathon
 * Feb 20:
-  * 10:00-18:00 hackathon
+  * 10:00-18:00 Hackathon
 * Feb 21:
-  * 10:00-18:00 hackathon
+  * 10:00-18:00 Hackathon
 * Feb 22:
-  * 10:00-18:00 hackathon
+  * 10:00-18:00 Hackathon
 * Feb 23:
- * 10:00-18:00 hackathon
- * 13:00-18:00 wrap-up
- * 18:00- party?
-* Feb 24: departure from Japan
-  * 9:00-12:00 meeting (not mandatory)
+ * 10:00-18:00 Hackathon
+ * 13:00-18:00 Wrap-up
+ * 18:00- Party?
+* Feb 24: Departure from Japan
+  * 9:00-12:00 Meeting (not mandatory)
 
 ### Participants
 
