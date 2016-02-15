@@ -6,7 +6,7 @@ Tentative titles of the 2nd RDF summit seminar. Order of the talks yet to be det
 
 * Erik Garrison
   * A toolkit for working with genome variation graphs
-* Juoni Sirén
+* Jouni Sirén
   * Indexing Graphs for Path Queries
 * Jerven Bolleman
   * RDF/SPARQL a Swiss-Prot practical perspective
