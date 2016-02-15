@@ -25,7 +25,7 @@ Tentative topics for the 2nd RDF summit may include (but not limited to):
 * Feb 18: arrival to Japan
 * Feb 19:
   * gather at the hotel lobby by 9:00 AM
-  * 10:00-12:00 seminar at ToMMo
+  * 10:00-12:00 seminar at ToMMo --> See the program in [[Seminar]]
   * 13:00-18:00 hackathon
 * Feb 20:
   * 10:00-18:00 hackathon
