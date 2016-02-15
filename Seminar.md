@@ -2,7 +2,7 @@ We'll have a informal seminar on the first day of the meeting (19 Feb 2016). The
 
 ## Program
 
-Tentative titles of the 2nd RDF summit seminar
+Tentative titles of the 2nd RDF summit seminar. Order of the talks yet to be determined.
 
 * Erik Garrison
   * A toolkit for working with genome variation graphs
