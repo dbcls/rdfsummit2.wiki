@@ -8,5 +8,9 @@ Tentative titles of the 2nd RDF summit seminar. Order of the talks yet to be det
   * A toolkit for working with genome variation graphs
 * Jouni Sirén
   * Indexing Graphs for Path Queries
+* Orion Buske
+  * Exchanging case summaries to discover rare disease cohorts across organizations
 * Jerven Bolleman
   * RDF/SPARQL a Swiss-Prot practical perspective
+* Kieron Taylor
+  * Annotation —???—> variant graph
