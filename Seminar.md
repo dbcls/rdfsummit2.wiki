@@ -4,6 +4,10 @@ We'll have a informal seminar on the first day of the meeting (19 Feb 2016). The
 
 Tentative titles of the 2nd RDF summit seminar. Order of the talks yet to be determined.
 
+### Morning session
+
+Feb 19th, 10:00-12:00.
+
 * Erik Garrison
   * A toolkit for working with genome variation graphs
 * Jouni Sirén
@@ -14,3 +18,10 @@ Tentative titles of the 2nd RDF summit seminar. Order of the talks yet to be det
   * RDF/SPARQL a Swiss-Prot practical perspective
 * Kieron Taylor
   * Annotation —???—> variant graph
+
+### Afternoon session
+
+Feb 19th, 13:00-14:00.
+
+* Masao Nagasaki
+  * Japanese genome project in Tohoku Medical Megabank
