@@ -14,6 +14,8 @@ Feb 19th, 10:00-12:00.
   * Indexing Graphs for Path Queries
 * Orion Buske
   * Exchanging case summaries to discover rare disease cohorts across organizations
+* Adam Novak
+  * The Human Genome Variation Map Graph Bake-Off
 * Jerven Bolleman
   * RDF/SPARQL a Swiss-Prot practical perspective
 * Kieron Taylor
