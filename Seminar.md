@@ -4,7 +4,7 @@ We'll have a informal seminar on the first day of the meeting (19 Feb 2016). The
 
 Tentative titles of the 2nd RDF summit seminar. Order of the talks yet to be determined.
 
-Feb 19th, 13:00-15:00.
+Feb 19th, 13:00-16:00.
 
 * Toshiaki Katayama
   * Introduction to the 2nd DBCLS RDF summit
