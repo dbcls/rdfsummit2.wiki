@@ -22,3 +22,5 @@ Feb 19th, 13:00-15:00.
   * RDF/SPARQL a Swiss-Prot practical perspective
 * Kieron Taylor
   * Annotation —???—> variant graph
+
+Group photo
