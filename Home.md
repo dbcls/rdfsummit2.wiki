@@ -26,7 +26,7 @@ Tentative topics for the 2nd RDF summit may include (but not limited to):
 * Feb 19:
   * 9:00 Gather at the hotel lobby
   * 10:00-12:00 [[Seminar]] at ToMMo
-  * 13:00-18:00 Hackathon
+  * 13:00-18:00 Hackathon [[20160219]]
 * Feb 20:
   * 10:00-18:00 Hackathon
 * Feb 21:
