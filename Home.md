@@ -28,15 +28,15 @@ Tentative topics for the 2nd RDF summit may include (but not limited to):
   * 10:00-12:00 [[Seminar]] at ToMMo
   * 13:00-18:00 Hackathon [[20160219]]
 * Feb 20:
-  * 10:00-18:00 Hackathon
+  * 10:00-18:00 Hackathon [[20160220]]
 * Feb 21:
-  * 10:00-18:00 Hackathon
+  * 10:00-18:00 Hackathon [[20160221]]
 * Feb 22:
-  * 10:00-18:00 Hackathon, Excursion?
+  * 10:00-18:00 Hackathon [[20160222]], Excursion?
 * Feb 23:
- * 10:00-18:00 Hackathon
- * 13:00-18:00 Wrap-up
- * 18:00- Party?
+  * 10:00-18:00 Hackathon [[20160223]]
+  * 13:00-18:00 Wrap-up
+  * 18:00- Party?
 * Feb 24: Departure from Japan
   * 9:00-12:00 Meeting (not mandatory)
 
