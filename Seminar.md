@@ -27,6 +27,6 @@ Feb 19th, 13:00-16:00.
 * Hajime Suzuki
   * TBA
 * Kana Shimizu
-  * SlideSort for NGS data and privacy preserving search
+  * SlideSort for comparative NGS data and privacy preserving search for sensitive data
 
 Group photo
