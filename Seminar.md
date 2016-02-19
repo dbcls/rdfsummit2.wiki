@@ -23,7 +23,7 @@ Feb 19th, 13:00-16:00.
 * Kieron Taylor
   * Annotation —???—> variant graph
 * Maciek Smuga-Otto
-  * TBA
+  * Big vs enormous data in genomics
 * Hajime Suzuki
   * TBA
 * Kana Shimizu
