@@ -27,6 +27,6 @@ Feb 19th, 13:00-16:00.
 * Hajime Suzuki
   * TBA
 * Kana Shimizu
-  * TBA
+  * SlideSort for NGS data and privacy preserving search
 
 Group photo
