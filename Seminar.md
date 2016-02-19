@@ -22,5 +22,11 @@ Feb 19th, 13:00-16:00.
   * RDF/SPARQL a Swiss-Prot practical perspective
 * Kieron Taylor
   * Annotation —???—> variant graph
+* Maciek Smuga-Otto
+  * TBA
+* Hajime Suzuki
+  * TBA
+* Kana Shimizu
+  * TBA
 
 Group photo
