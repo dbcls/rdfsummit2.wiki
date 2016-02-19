@@ -7,7 +7,7 @@ Tentative titles of the 2nd RDF summit seminar. Order of the talks yet to be det
 Feb 19th, 13:00-16:00.
 
 * Toshiaki Katayama
-  * Introduction to the 2nd DBCLS RDF summit
+  * [Introduction to the 2nd DBCLS RDF summit](https://dl.dropboxusercontent.com/u/429992/20160219-RDFsummit2.pdf)
 * Masao Nagasaki
   * Japanese genome project in Tohoku Medical Megabank
 * Adam Novak
