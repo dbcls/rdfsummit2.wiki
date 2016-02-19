@@ -25,7 +25,7 @@ Feb 19th, 13:00-16:00.
 * Maciek Smuga-Otto
   * Big vs enormous data in genomics
 * Hajime Suzuki
-  * TBA
+  * Fast dynamic programming algorithm for nucleotide sequences, and long read alignment on string graphs
 * Kana Shimizu
   * SlideSort for comparative NGS data and privacy preserving search for sensitive data
 
