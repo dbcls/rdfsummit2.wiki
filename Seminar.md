@@ -13,7 +13,7 @@ Feb 19th, 13:00-16:00.
 * Adam Novak
   * The Human Genome Variation Map Graph Bake-Off
 * Erik Garrison
-  * [A toolkit for working with genome variation graphs](https://docs.google.com/presentation/d/143IFl942xypvYaI65qw8DxNr72EfkSLi5uNG3RmjkJ0/edit?usp=sharing)
+  * [A toolkit for working with genome variation graphs](https://docs.google.com/presentation/d/143IFl942xypvYaI65qw8DxNr72EfkSLi5uNG3RmjkJ0/edit?usp=sharing) (see also [a recent, similar presentation](https://docs.google.com/presentation/d/1Y5qtrFHsoqISEbPoXIc2ilhotkoVaKQ04Ugjpm7KvRs/edit?usp=sharing))
 * Jouni Sirén
   * Indexing Graphs for Path Queries
 * Orion Buske
