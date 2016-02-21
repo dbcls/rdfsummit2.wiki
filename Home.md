@@ -32,7 +32,7 @@ Tentative topics for the 2nd RDF summit may include (but not limited to):
 * Feb 21:
   * 10:00-18:00 Hackathon [[20160221]]
 * Feb 22:
-  * 10:00-18:00 Hackathon [[20160222]], Excursion?
+  * 10:00-18:00 Hackathon [[20160222]], [[Excursion]]
 * Feb 23:
   * 10:00-18:00 Hackathon [[20160223]]
   * 13:00-18:00 Wrap-up
