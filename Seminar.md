@@ -11,7 +11,7 @@ Feb 19th, 13:00-16:00.
 * Masao Nagasaki
   * Japanese genome project in Tohoku Medical Megabank
 * Adam Novak
-  * The Human Genome Variation Map Graph Bake-Off
+  * [The Human Genome Variation Map Graph Bake-Off](https://docs.google.com/presentation/d/1SlNFA4n4hvxGNl8WrmtsMngaPA59jQVvMg0avBoP9x0/edit?usp=sharing)
 * Erik Garrison
   * [A toolkit for working with genome variation graphs](https://docs.google.com/presentation/d/143IFl942xypvYaI65qw8DxNr72EfkSLi5uNG3RmjkJ0/edit?usp=sharing) (see also [a recent, similar presentation](https://docs.google.com/presentation/d/1Y5qtrFHsoqISEbPoXIc2ilhotkoVaKQ04Ugjpm7KvRs/edit?usp=sharing))
 * Jouni Sirén
