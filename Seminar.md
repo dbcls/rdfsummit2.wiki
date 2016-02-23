@@ -15,7 +15,7 @@ Feb 19th, 13:00-16:00.
 * Erik Garrison
   * [A toolkit for working with genome variation graphs](https://docs.google.com/presentation/d/143IFl942xypvYaI65qw8DxNr72EfkSLi5uNG3RmjkJ0/edit?usp=sharing) (see also [a recent, similar presentation](https://docs.google.com/presentation/d/1Y5qtrFHsoqISEbPoXIc2ilhotkoVaKQ04Ugjpm7KvRs/edit?usp=sharing))
 * Jouni Sirén
-  * Indexing Graphs for Path Queries
+  * [Indexing Graphs for Path Queries](http://jltsiren.kapsi.fi/files/sendai2016.pdf)
 * Orion Buske
   * Exchanging case summaries to discover rare disease cohorts across organizations
 * Jerven Bolleman
