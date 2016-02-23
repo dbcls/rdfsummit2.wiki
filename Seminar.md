@@ -30,3 +30,4 @@ Feb 19th, 13:00-16:00.
   * SlideSort for comparative NGS data and privacy preserving search for sensitive data
 
 Group photo
+  * [Photo by Toshiaki's iPhone](https://www.flickr.com/gp/29323329@N05/Esn77q)
