@@ -47,7 +47,7 @@ International:
 * Erik Garrison (Sanger, UK) - vg
 * Jouni Siren (Sanger, UK) - GCSA2
 * Adam Novak (UCSC, US) - reference genome graph
-* Maciek Otto (UCSC, US) - reference genome graph server
+* Maciek Smuga-Otto (UCSC, US) - reference genome graph server
 * Orion Buske (Univ of Toronto, Canada) - Match Maker Exchange, PhenomeCentral
 * Jerven Bolleman (SIB, Swiss) - UniProt RDF, FALDO
 * Kieron Taylor (EBI, UK) - Ensembl
