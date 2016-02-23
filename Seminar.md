@@ -19,7 +19,7 @@ Feb 19th, 13:00-16:00.
 * Orion Buske
   * Exchanging case summaries to discover rare disease cohorts across organizations
 * Jerven Bolleman
-  * RDF/SPARQL a Swiss-Prot practical perspective
+  * [RDF/SPARQL a Swiss-Prot practical perspective](http://www.slideshare.net/jervenbolleman/why-sparql-tohu)
 * Kieron Taylor
   * Annotation —???—> variant graph
 * Maciek Smuga-Otto
