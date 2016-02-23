@@ -17,7 +17,7 @@ Feb 19th, 13:00-16:00.
 * Jouni Sirén
   * [Indexing Graphs for Path Queries](http://jltsiren.kapsi.fi/files/sendai2016.pdf)
 * Orion Buske
-  * Exchanging case summaries to discover rare disease cohorts across organizations
+  * [Exchanging case summaries to discover rare disease cohorts across organizations](https://docs.google.com/presentation/d/1rx8oFy1BKM5nYy6_K9f7za2AMZp-9ztHninc33zUg3Q/edit?usp=sharing)
 * Jerven Bolleman
   * [RDF/SPARQL a Swiss-Prot practical perspective](http://www.slideshare.net/jervenbolleman/why-sparql-tohu)
 * Kieron Taylor
